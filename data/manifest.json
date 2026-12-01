@@ -1,0 +1,17 @@
+{
+  "source": "annales.html",
+  "sourceSha256": "668db20511e22d1b996da721592712084ee3c1538274da22bfe8499fcb8bcdc5",
+  "note": "Fichiers générés par tools/extract.mjs. Ne pas modifier à la main.",
+  "files": {
+    "data/questions.json": {
+      "from": "annales.html ligne 144 (const DATA = … ;)",
+      "bytes": 2715538,
+      "sha256": "bf7380337356772f77d57a27dcc9c40c16ff700ebbfb820f9c4bb032e0b19da0"
+    },
+    "data/item-titles.json": {
+      "from": "annales.html ligne 145 (const ITITLES = … ;)",
+      "bytes": 16774,
+      "sha256": "814a2d0762cc6c2df3f6ddfca88161164e98540deeedfb0c241146f29bf0a9e5"
+    }
+  }
+}
