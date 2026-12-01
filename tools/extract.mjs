@@ -20,6 +20,11 @@ export const TARGETS = [
   { name: "ITITLES", prefix: "const ITITLES = ", file: "data/item-titles.json" },
 ];
 export const MANIFEST = "data/manifest.json";
+// Empreintes ÉPINGLÉES dans le code de l'application : c'est elles (et non manifest.json,
+// servi à côté des données) que js/data.js utilise pour vérifier l'intégrité.
+export const PINS = "js/data-pins.js";
+// Fichier rédigé à la main (pas extrait) mais vérifié de la même façon par l'application.
+export const EXTRA_PINNED = ["data/known-issues.json"];
 
 export const sha256 = (buf) => createHash("sha256").update(buf).digest("hex");
 
@@ -52,6 +57,17 @@ export function buildOutputs(htmlBuf) {
     }])),
   };
   files[MANIFEST] = Buffer.from(JSON.stringify(manifest, null, 2) + "\n", "utf8");
+  const pins = {};
+  for (const l of lits) pins[l.file] = { bytes: files[l.file].length, sha256: sha256(files[l.file]) };
+  for (const rel of EXTRA_PINNED) {
+    const buf = readFileSync(path.join(ROOT, rel));
+    pins[rel] = { bytes: buf.length, sha256: sha256(buf) };
+  }
+  files[PINS] = Buffer.from(
+    "// Généré par tools/extract.mjs : NE PAS MODIFIER À LA MAIN (npm run extract).\n" +
+    "// Empreintes attendues des fichiers de données. Elles font partie du code de l'application :\n" +
+    "// la confiance vient du code servi en HTTPS, pas d'un fichier servi à côté des données.\n" +
+    "export const DATA_PINS = " + JSON.stringify(pins, null, 2) + ";\n", "utf8");
   return files;
 }
 

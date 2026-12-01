@@ -1,0 +1,1989 @@
+{
+ "version": 1,
+ "note": "Problèmes constatés dans la source. Données NON corrigées. Voir docs/unresolved-issues.md.",
+ "categories": {
+  "contenu": "Contenu",
+  "image": "Image",
+  "caracteres": "Caractères invisibles",
+  "format": "Format",
+  "ordre": "Ordre des propositions",
+  "export": "Restes d'export",
+  "metadonnees": "Métadonnées"
+ },
+ "issues": [
+  {
+   "id": "D1",
+   "category": "image",
+   "target": "CCB Paris Avr. 2026|P1|QI|22#1",
+   "show": true,
+   "note": "Le nom du fichier image (QI23_q1_1.png) ne correspond pas au numéro de cette question. L'image semble cohérente avec l'énoncé, mais n'a pas été vérifiée visuellement."
+  },
+  {
+   "id": "D1",
+   "category": "image",
+   "target": "CCB Paris Avr. 2026|P2|QI|5#1",
+   "show": true,
+   "note": "Le nom du fichier image (QI4_q1_1.png) ne correspond pas au numéro de cette question. L'image semble cohérente avec l'énoncé, mais n'a pas été vérifiée visuellement."
+  },
+  {
+   "id": "D1",
+   "category": "image",
+   "target": "CCB Paris Avr. 2026|P2|KFP|3#3",
+   "show": true,
+   "note": "Le nom du fichier image (DP2_d_1.png) ne correspond pas au numéro de cette question. L'image semble cohérente avec l'énoncé, mais n'a pas été vérifiée visuellement."
+  },
+  {
+   "id": "D1",
+   "category": "image",
+   "target": "CCB Paris Avr. 2026|P2|QI|25#1",
+   "show": true,
+   "note": "Le nom du fichier image (DP6_q5_1.png) ne correspond pas au numéro de cette question. L'image semble cohérente avec l'énoncé, mais n'a pas été vérifiée visuellement."
+  },
+  {
+   "id": "D1",
+   "category": "image",
+   "target": "CCB Paris Avr. 2026|P2|QI|37#1",
+   "show": true,
+   "note": "Le nom du fichier image (QI38_q1_1.png) ne correspond pas au numéro de cette question. L'image semble cohérente avec l'énoncé, mais n'a pas été vérifiée visuellement."
+  },
+  {
+   "id": "D1",
+   "category": "image",
+   "target": "CCB Paris Avr. 2026|P2|QI|58#1",
+   "show": true,
+   "note": "Le nom du fichier image (DP7_q5_1.png) ne correspond pas au numéro de cette question. L'image semble cohérente avec l'énoncé, mais n'a pas été vérifiée visuellement."
+  },
+  {
+   "id": "D1",
+   "category": "image",
+   "target": "CCB Paris Avr. 2026|P3|QI|9#1",
+   "show": true,
+   "note": "Le nom du fichier image (QI8_q1_1.png) ne correspond pas au numéro de cette question. L'image semble cohérente avec l'énoncé, mais n'a pas été vérifiée visuellement."
+  },
+  {
+   "id": "D1",
+   "category": "image",
+   "target": "CCB Paris Avr. 2026|P3|DP|4#6",
+   "show": true,
+   "note": "Le nom du fichier image (DP2_q1_1.png) ne correspond pas au numéro de cette question. L'image semble cohérente avec l'énoncé, mais n'a pas été vérifiée visuellement."
+  },
+  {
+   "id": "D1",
+   "category": "image",
+   "target": "CCB Paris Avr. 2026|P3|DP|12",
+   "show": true,
+   "note": "Le nom du fichier image (DP11_q6_1.png) ne correspond pas au numéro de ce dossier. L'image semble cohérente avec l'énoncé, mais n'a pas été vérifiée visuellement."
+  },
+  {
+   "id": "D2",
+   "category": "caracteres",
+   "target": "ECN 2024|P1|QI|41#1",
+   "show": true,
+   "note": "1 caractère(s) NUL invisible(s) dans : énoncé. Un symbole inattendu peut apparaître ; le texte est affiché tel quel."
+  },
+  {
+   "id": "D3",
+   "category": "caracteres",
+   "target": "EDN 2023|P1|QI|20#1",
+   "show": false,
+   "note": "Espace de largeur nulle dans : propositions (peut gêner la recherche d'un mot)."
+  },
+  {
+   "id": "D2",
+   "category": "caracteres",
+   "target": "EDN 2025|P3|QI|20#1",
+   "show": true,
+   "note": "2 caractère(s) NUL invisible(s) dans : propositions. Un symbole inattendu peut apparaître ; le texte est affiché tel quel."
+  },
+  {
+   "id": "D3",
+   "category": "caracteres",
+   "target": "CCB Paris Avr. 2025|P2|DP|12#5",
+   "show": false,
+   "note": "Marque d'ordre d'octets (BOM) invisible dans : énoncé."
+  },
+  {
+   "id": "D2",
+   "category": "caracteres",
+   "target": "CCB Paris Nat. 2026|P1|QI|36#1",
+   "show": true,
+   "note": "18 caractère(s) NUL invisible(s) dans : commentaire. Un symbole inattendu peut apparaître ; le texte est affiché tel quel."
+  },
+  {
+   "id": "D2",
+   "category": "caracteres",
+   "target": "CCB Paris Nat. 2026|P3|QI|56#1",
+   "show": true,
+   "note": "14 caractère(s) NUL invisible(s) dans : commentaire. Un symbole inattendu peut apparaître ; le texte est affiché tel quel."
+  },
+  {
+   "id": "D4",
+   "category": "contenu",
+   "target": "CCB Paris Nat. 2026|P1|QI|30#1",
+   "show": true,
+   "note": "Les propositions n'ont pas de texte dans la source. Elles sont affichées vides, telles quelles."
+  },
+  {
+   "id": "D5",
+   "category": "ordre",
+   "target": "CCB Paris Nat. 2026|P1|DP|2#6",
+   "show": true,
+   "note": "Propositions dans l'ordre de la source : C, B, A, D, E, F. Le corrigé utilise ces lettres."
+  },
+  {
+   "id": "D5",
+   "category": "ordre",
+   "target": "CCB Paris Nat. 2026|P1|QI|57#1",
+   "show": true,
+   "note": "Propositions dans l'ordre de la source : B, A, C, D, E. Le corrigé utilise ces lettres."
+  },
+  {
+   "id": "D5",
+   "category": "ordre",
+   "target": "CCB Paris Nat. 2026|P2|QI|25#1",
+   "show": true,
+   "note": "Propositions dans l'ordre de la source : E, A, B, C, D. Le corrigé utilise ces lettres."
+  },
+  {
+   "id": "D5",
+   "category": "ordre",
+   "target": "CCB Paris Nat. 2026|P3|QI|29#1",
+   "show": true,
+   "note": "Propositions dans l'ordre de la source : B, A, C, D, E. Le corrigé utilise ces lettres."
+  },
+  {
+   "id": "D6",
+   "category": "format",
+   "target": "EDN 2025|P2|DP|39#1",
+   "show": true,
+   "note": "Cette « question » TCS sans proposition est la consigne du TCS (Nota bene) dans la source."
+  },
+  {
+   "id": "D6",
+   "category": "format",
+   "target": "EDN 2025|R1|DP|37#1",
+   "show": true,
+   "note": "Cette « question » TCS sans proposition est la consigne du TCS (Nota bene) dans la source."
+  },
+  {
+   "id": "D7",
+   "category": "image",
+   "target": "CCB Paris Déc. 2025|P3|DP|1#2",
+   "show": true,
+   "note": "Question de zone sans image dans la source : elle ne peut pas être faite telle quelle."
+  },
+  {
+   "id": "D7",
+   "category": "image",
+   "target": "CCB Paris Déc. 2025|P3|DP|5#2",
+   "show": true,
+   "note": "Question de zone sans image dans la source : elle ne peut pas être faite telle quelle."
+  },
+  {
+   "id": "D7",
+   "category": "image",
+   "target": "CCB Paris Avr. 2025|P1|DP|3#1",
+   "show": true,
+   "note": "Question de zone sans image dans la source : elle ne peut pas être faite telle quelle."
+  },
+  {
+   "id": "D7",
+   "category": "image",
+   "target": "CCB Paris Avr. 2025|P3|QI|16#1",
+   "show": true,
+   "note": "Question de zone sans image dans la source : elle ne peut pas être faite telle quelle."
+  },
+  {
+   "id": "D7",
+   "category": "image",
+   "target": "CCB Paris Avr. 2025|P3|QI|17#1",
+   "show": true,
+   "note": "Question de zone sans image dans la source : elle ne peut pas être faite telle quelle."
+  },
+  {
+   "id": "D7",
+   "category": "image",
+   "target": "CCB Paris Avr. 2025|P3|QI|18#1",
+   "show": true,
+   "note": "Question de zone sans image dans la source : elle ne peut pas être faite telle quelle."
+  },
+  {
+   "id": "D7",
+   "category": "image",
+   "target": "CCB Paris Avr. 2025|P3|QI|19#1",
+   "show": true,
+   "note": "Question de zone sans image dans la source : elle ne peut pas être faite telle quelle."
+  },
+  {
+   "id": "D7",
+   "category": "image",
+   "target": "CCB Paris Avr. 2025|P3|QI|20#1",
+   "show": true,
+   "note": "Question de zone sans image dans la source : elle ne peut pas être faite telle quelle."
+  },
+  {
+   "id": "D7",
+   "category": "image",
+   "target": "CCB Paris Avr. 2025|P3|QI|24#1",
+   "show": true,
+   "note": "Question de zone sans image dans la source : elle ne peut pas être faite telle quelle."
+  },
+  {
+   "id": "D7",
+   "category": "image",
+   "target": "CCB Paris Avr. 2025|P3|DP|10#3",
+   "show": true,
+   "note": "Question de zone sans image dans la source : elle ne peut pas être faite telle quelle."
+  },
+  {
+   "id": "D7",
+   "category": "image",
+   "target": "CCB Paris Avr. 2025|P3|DP|13#4",
+   "show": true,
+   "note": "Question de zone sans image dans la source : elle ne peut pas être faite telle quelle."
+  },
+  {
+   "id": "D7",
+   "category": "image",
+   "target": "CCB Paris Nat. 2026|P1|QI|47#1",
+   "show": true,
+   "note": "Question de zone sans image dans la source : elle ne peut pas être faite telle quelle."
+  },
+  {
+   "id": "D7",
+   "category": "image",
+   "target": "CCB Paris Nat. 2026|P2|QI|1#1",
+   "show": true,
+   "note": "Question de zone sans image dans la source : elle ne peut pas être faite telle quelle."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Déc. 2025|P1|DP|1#4",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : « Poids (en Kg) … »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Déc. 2025|P1|DP|6#5",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : « Poids (en Kg) … »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Déc. 2025|P1|DP|8#2",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : « Poids (en Kg) … »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Déc. 2025|P1|DP|8#3",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : une date en début de texte."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Déc. 2025|P1|KFP|1#3",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : une date en début de texte."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Déc. 2025|P2|DP|4#3",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : « Poids (en Kg) … »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Déc. 2025|P3|DP|5#3",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : « Poids (en Kg) … »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Déc. 2025|P3|DP|8#4",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : une date en début de texte."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Avr. 2026|P1|DP|4#2",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : « Poids (en Kg) … »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Avr. 2026|P1|DP|4#7",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : « Poids (en Kg) … »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Avr. 2026|P3|QI|4#1",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : « Poids (en Kg) … »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Avr. 2026|P3|DP|7#1",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : « Poids (en Kg) … »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Avr. 2026|P3|DP|7#2",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : « Poids (en Kg) … »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Avr. 2026|P3|DP|13#5",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : « docimologie_… »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Avr. 2026|P3|DP|14#1",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : « Poids (en Kg) … »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Avr. 2026|P3|DP|15#4",
+   "show": true,
+   "note": "Le commentaire de correction contient des restes d'export : « Poids (en Kg) … »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P1|DP|1#2",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P1|DP|3#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P1|QI|7#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P1|QI|10#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P1|QI|14#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P1|QI|23#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P1|QI|31#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P1|QI|53#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P1|QI|61#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P2|DP|5#2",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P2|DP|6#2",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P2|QI|19#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P2|QI|45#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P2|QI|58#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P3|QI|34#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P3|QI|37#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D8",
+   "category": "export",
+   "target": "CCB Paris Nat. 2026|P3|QI|38#1",
+   "show": false,
+   "note": "La liste des réponses acceptées se termine par « ; »."
+  },
+  {
+   "id": "D9",
+   "category": "caracteres",
+   "target": "CCB Paris Déc. 2025|P3|DP|3#3",
+   "show": false,
+   "note": "L'énoncé se termine par un saut de ligne ou un caractère invisible."
+  },
+  {
+   "id": "D9",
+   "category": "caracteres",
+   "target": "CCB Paris Avr. 2025|P2|DP|12#5",
+   "show": false,
+   "note": "L'énoncé se termine par un saut de ligne ou un caractère invisible."
+  },
+  {
+   "id": "D9",
+   "category": "caracteres",
+   "target": "CCB Paris Avr. 2026|P3|DP|10#4",
+   "show": false,
+   "note": "L'énoncé se termine par un saut de ligne ou un caractère invisible."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Déc. 2025|LCA|LCA|1",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Déc. 2025|LCA|LCA|1",
+   "show": false,
+   "note": "Aucune matière associée dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Déc. 2025|LCA|LCA|2",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Déc. 2025|LCA|LCA|2",
+   "show": false,
+   "note": "Aucune matière associée dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Avr. 2026|LCA|LCA|1",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Avr. 2026|LCA|LCA|1",
+   "show": false,
+   "note": "Aucune matière associée dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Avr. 2026|LCA|LCA|2",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Avr. 2026|LCA|LCA|2",
+   "show": false,
+   "note": "Aucune matière associée dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|1",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|4",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|5",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|6",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|7",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|8",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|9",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|10",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|10",
+   "show": false,
+   "note": "Aucune matière associée dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|11",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|15",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|16",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|17",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|18",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|19",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|20",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|22",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|23",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|24",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|25",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|26",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|27",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|28",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|29",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|30",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|31",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|32",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|33",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|35",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|37",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|38",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|39",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|40",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|41",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|42",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|43",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|44",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|45",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|46",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|47",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|48",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|49",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|51",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|53",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|54",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|55",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|56",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|58",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|59",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|60",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|62",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|63",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|QI|64",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P1|TCS|1",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|1",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|2",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|3",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|4",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|5",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|6",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|7",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|8",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|9",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|10",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|11",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|12",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|13",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|14",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|15",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|18",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|19",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|20",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|21",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|22",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|23",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|24",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|25",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|26",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|27",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|28",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|31",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|32",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|33",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|34",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|35",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|36",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|37",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|40",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|41",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|43",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|44",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|45",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|46",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|47",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|49",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|50",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|51",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|52",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|53",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|55",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|56",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|57",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|58",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|60",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|61",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|62",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|63",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|QI|64",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|TCS|1",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P2|TCS|2",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|1",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|3",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|4",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|5",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|6",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|7",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|8",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|9",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|10",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|11",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|12",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|13",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|14",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|16",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|17",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|18",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|19",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|20",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|21",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|22",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|24",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|25",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|26",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|29",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|30",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|31",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|32",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|33",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|34",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|35",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|38",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|39",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|40",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|41",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|42",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|43",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|44",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|45",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|46",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|47",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|48",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|49",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|50",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|51",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|52",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|54",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|55",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|56",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|58",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|60",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P3|QI|61",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P4|LCA|1",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P4|LCA|1",
+   "show": false,
+   "note": "Aucune matière associée dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P4|LCA|2",
+   "show": false,
+   "note": "Aucun item EDN associé dans la source."
+  },
+  {
+   "id": "D10",
+   "category": "metadonnees",
+   "target": "CCB Paris Nat. 2026|P4|LCA|2",
+   "show": false,
+   "note": "Aucune matière associée dans la source."
+  },
+  {
+   "id": "D12",
+   "category": "contenu",
+   "target": "CCB Paris Déc. 2025|P2|QI|21#1",
+   "show": true,
+   "note": "QRP dont le corrigé ne contient qu'une seule bonne réponse : une seule case peut être cochée. À vérifier dans la source."
+  },
+  {
+   "id": "D12",
+   "category": "contenu",
+   "target": "CCB Paris Avr. 2026|P1|DP|11#2",
+   "show": true,
+   "note": "QRP dont le corrigé ne contient qu'une seule bonne réponse : une seule case peut être cochée. À vérifier dans la source."
+  },
+  {
+   "id": "D12",
+   "category": "contenu",
+   "target": "CCB Paris Avr. 2026|P2|DP|3#1",
+   "show": true,
+   "note": "QRP dont le corrigé ne contient qu'une seule bonne réponse : une seule case peut être cochée. À vérifier dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:1",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:2",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:6",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:28",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:61",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:93",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:125",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:139",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:140",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:141",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:154",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:177",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:187",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:188",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:267",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:293",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:295",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:321",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:323",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:325",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:326",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:330",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:335",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D13",
+   "category": "metadonnees",
+   "target": "item:343",
+   "show": false,
+   "note": "Titre d'item tronqué dans la source."
+  },
+  {
+   "id": "D16",
+   "category": "contenu",
+   "target": "CCB Paris Déc. 2025|LCA|LCA|1",
+   "show": true,
+   "note": "L'article de lecture critique n'est pas fourni dans la source : seules les questions sont disponibles."
+  },
+  {
+   "id": "D16",
+   "category": "contenu",
+   "target": "CCB Paris Déc. 2025|LCA|LCA|2",
+   "show": true,
+   "note": "L'article de lecture critique n'est pas fourni dans la source : seules les questions sont disponibles."
+  },
+  {
+   "id": "D16",
+   "category": "contenu",
+   "target": "CCB Paris Avr. 2025|LCA|LCA|1",
+   "show": true,
+   "note": "L'article de lecture critique n'est pas fourni dans la source : seules les questions sont disponibles."
+  },
+  {
+   "id": "D16",
+   "category": "contenu",
+   "target": "CCB Paris Avr. 2025|LCA|LCA|2",
+   "show": true,
+   "note": "L'article de lecture critique n'est pas fourni dans la source : seules les questions sont disponibles."
+  },
+  {
+   "id": "D16",
+   "category": "contenu",
+   "target": "CCB Paris Avr. 2026|LCA|LCA|1",
+   "show": true,
+   "note": "L'article de lecture critique n'est pas fourni et l'énoncé du dossier est vide dans la source."
+  },
+  {
+   "id": "D16",
+   "category": "contenu",
+   "target": "CCB Paris Avr. 2026|LCA|LCA|2",
+   "show": true,
+   "note": "L'article de lecture critique n'est pas fourni dans la source : seules les questions sont disponibles."
+  },
+  {
+   "id": "D16",
+   "category": "contenu",
+   "target": "CCB Paris Nat. 2026|P4|LCA|1",
+   "show": true,
+   "note": "L'article de lecture critique n'est pas fourni dans la source : seules les questions sont disponibles."
+  },
+  {
+   "id": "D16",
+   "category": "contenu",
+   "target": "CCB Paris Nat. 2026|P4|LCA|2",
+   "show": true,
+   "note": "L'article de lecture critique n'est pas fourni dans la source : seules les questions sont disponibles."
+  },
+  {
+   "id": "D17",
+   "category": "contenu",
+   "target": "CCB Paris Déc. 2025|P1|DP|1",
+   "show": false,
+   "note": "Énoncé de dossier vide : la présentation du cas figure dans la question 1."
+  },
+  {
+   "id": "D17",
+   "category": "contenu",
+   "target": "CCB Paris Avr. 2025|P3|KFP|4",
+   "show": false,
+   "note": "Énoncé de dossier vide : la présentation du cas figure dans la question 1."
+  },
+  {
+   "id": "D17",
+   "category": "contenu",
+   "target": "CCB Paris Avr. 2026|P1|DP|3",
+   "show": false,
+   "note": "Énoncé de dossier vide : la présentation du cas figure dans la question 1."
+  }
+ ]
+}
